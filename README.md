@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/logos/logo_ub.png" alt="Universitas Brawijaya" height="80" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/logo_matlab.png" alt="MATLAB" height="75" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/logo_res.png" alt="Robotics and Embedded System Laboratory (RES)" height="85" />
+</p>
+
 # Decentralized Drone Swarm Control in MATLAB (Consensus & Formation Control)
 
 ![5-Drone Swarm V-Formation Animation](assets/drone_v_formation.gif)
