@@ -106,6 +106,17 @@ Five drones take off from scattered positions and assemble into an aerodynamic V
 
 ---
 
+## Authors & Task Division
+
+**Robotics and Embedded System (RES) Laboratory — Universitas Brawijaya**
+
+| Name | Primary Scope & Contribution | Related Scripts & Functions |
+| :--- | :--- | :--- |
+| **Syarief Choirul Anwar** | **Consensus Control (1D):** Communication topology design (*Disconnected*, *Connected Undirected*, and *Directed Leader-Follower*), consensus dynamics modeling, and 6-drone altitude convergence analysis. | `01_consensus_1d/compare_consensus_cases.m`, `functions/consensus_dynamics.m` |
+| **Keirio Omar Attallah** | **Formation Control (2D):** *Weak* vs. *Strong Formation Control* comparison (4-drone square formation), 5-drone *Leader-Follower* V-formation demo, trajectory animation, and *Formation Error* convergence evaluation. | `02_formation_2d/compare_weak_vs_strong.m`, `02_formation_2d/demo_drone_v_formation.m`, `functions/formation_dynamics.m` |
+
+---
+
 ## License
 
 Released for educational, research, and control systems engineering showcase purposes using MATLAB.
